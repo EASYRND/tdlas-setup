@@ -9,6 +9,11 @@ packages=(
     build-essential
     cmake
     git
+    ca-certificates
+    # Python runtime used by the TDLAS AI setup script.
+    python3
+    python3-venv
+    python3-pip
     libeigen3-dev
     libboost-all-dev
     htop

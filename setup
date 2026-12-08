@@ -81,6 +81,10 @@ for script in $(ls | grep '^[0-9][0-9]-.*\.sh' | grep -v '\.cpt$' | sort -V); do
     ./"$script"
     if [ $? -ne 0 ]; then
         echo "  > 오류: $script 실행에 실패했습니다. 계속 진행합니다."
+        if [[ "$script" == "07-ai.sh" || "$script" == "50-decrypt.sh" ]]; then
+            echo "  > 필수 TDLAS AI 의존성 또는 빌드 단계 실패로 설치를 중단합니다." >&2
+            exit 1
+        fi
     fi
     echo "--- $script 실행 완료 ---"
     echo ""

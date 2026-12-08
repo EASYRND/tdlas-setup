@@ -8,7 +8,11 @@ dirs=(
     /mnt/nvme
     /media/usb
     /opt/tdlas
+    /opt/tdlas/ai
+    /opt/tdlas/models
     /etc/opt/tdlas
+    /etc/opt/tdlas/recipe
+    /etc/opt/tdlas/recipe/ai
     /etc/opt/tdlas/das
     /etc/opt/tdlas/das/recipe
     /etc/opt/tdlas/cfwms
